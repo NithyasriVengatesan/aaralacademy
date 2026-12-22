@@ -1,0 +1,267 @@
+[06-Mar-2026 11:02:31 UTC] PHP Warning:  require(db.php): Failed to open stream: No such file or directory in /home2/aaralacademy/public_html/index.php on line 3
+[06-Mar-2026 11:02:31 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/aaralacademy/public_html/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/aaralacademy/public_html/index.php on line 3
+[06-Mar-2026 11:02:37 UTC] PHP Warning:  require(db.php): Failed to open stream: No such file or directory in /home2/aaralacademy/public_html/index.php on line 3
+[06-Mar-2026 11:02:37 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/aaralacademy/public_html/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/aaralacademy/public_html/index.php on line 3
+[06-Mar-2026 11:04:05 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:04:08 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:04:09 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:04:10 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:04:10 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:04:11 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:04:15 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:04:15 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:04:16 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:04:16 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:04:16 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:04:28 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:04:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:04:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:04:30 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:05:08 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:05:10 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:09:33 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:10:19 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:10:19 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:16:50 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaralaca_aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:16:53 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaralaca_aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:16:57 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaralaca_aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:17:26 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaralaca_aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:23:52 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaralaca_aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:23:53 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaralaca_aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:23:55 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaralaca_aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:31:08 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaralaca_aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:32:53 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaralaca_aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[06-Mar-2026 11:32:55 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home2/aaralacademy/public_html/db.php:7
+Stack trace:
+#0 /home2/aaralacademy/public_html/db.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaralaca_aaral')
+#1 /home2/aaralacademy/public_html/index.php(3): require('/home2/aaralaca...')
+#2 {main}
+  thrown in /home2/aaralacademy/public_html/db.php on line 7
+[09-Mar-2026 15:07:58 UTC] PHP Warning:  require_once(/home2/aaralacademy/public_html/PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in /home2/aaralacademy/public_html/contact_process.php on line 8
+[09-Mar-2026 15:07:58 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/aaralacademy/public_html/PHPMailer/src/Exception.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/aaralacademy/public_html/contact_process.php:8
+Stack trace:
+#0 {main}
+  thrown in /home2/aaralacademy/public_html/contact_process.php on line 8
+[10-Mar-2026 12:56:55 UTC] PHP Warning:  require_once(/home2/aaralacademy/public_html/PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in /home2/aaralacademy/public_html/contact_process.php on line 8
+[10-Mar-2026 12:56:55 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/aaralacademy/public_html/PHPMailer/src/Exception.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/aaralacademy/public_html/contact_process.php:8
+Stack trace:
+#0 {main}
+  thrown in /home2/aaralacademy/public_html/contact_process.php on line 8
+[12-Mar-2026 04:38:17 UTC] PHP Warning:  include(sidebar2.php): Failed to open stream: No such file or directory in /home2/aaralacademy/public_html/remove_materials.php on line 177
+[12-Mar-2026 04:38:17 UTC] PHP Warning:  include(): Failed opening 'sidebar2.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/aaralacademy/public_html/remove_materials.php on line 177
+[12-Mar-2026 04:38:33 UTC] PHP Warning:  include(sidebar2.php): Failed to open stream: No such file or directory in /home2/aaralacademy/public_html/remove_materials.php on line 177
+[12-Mar-2026 04:38:33 UTC] PHP Warning:  include(): Failed opening 'sidebar2.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/aaralacademy/public_html/remove_materials.php on line 177
+[12-Mar-2026 10:39:39 UTC] PHP Warning:  Undefined array key "upload_date" in /home2/aaralacademy/public_html/remove_materials.php on line 204
+[12-Mar-2026 10:39:39 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/aaralacademy/public_html/remove_materials.php on line 204
+[12-Mar-2026 10:41:23 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/fetch.php:4
+Stack trace:
+#0 /home2/aaralacademy/public_html/fetch.php(4): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaral')
+#1 {main}
+  thrown in /home2/aaralacademy/public_html/fetch.php on line 4
+[12-Mar-2026 10:41:28 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/fetch.php:4
+Stack trace:
+#0 /home2/aaralacademy/public_html/fetch.php(4): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaral')
+#1 {main}
+  thrown in /home2/aaralacademy/public_html/fetch.php on line 4
+[12-Mar-2026 10:43:38 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/admin_password.php:8
+Stack trace:
+#0 /home2/aaralacademy/public_html/admin_password.php(8): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaral')
+#1 {main}
+  thrown in /home2/aaralacademy/public_html/admin_password.php on line 8
+[12-Mar-2026 10:47:34 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/fetch.php:4
+Stack trace:
+#0 /home2/aaralacademy/public_html/fetch.php(4): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaral')
+#1 {main}
+  thrown in /home2/aaralacademy/public_html/fetch.php on line 4
+[12-Mar-2026 10:52:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/fetch.php:4
+Stack trace:
+#0 /home2/aaralacademy/public_html/fetch.php(4): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaral')
+#1 {main}
+  thrown in /home2/aaralacademy/public_html/fetch.php on line 4
+[12-Mar-2026 10:52:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/fetch.php:4
+Stack trace:
+#0 /home2/aaralacademy/public_html/fetch.php(4): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaral')
+#1 {main}
+  thrown in /home2/aaralacademy/public_html/fetch.php on line 4
+[12-Mar-2026 10:52:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/fetch.php:4
+Stack trace:
+#0 /home2/aaralacademy/public_html/fetch.php(4): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaral')
+#1 {main}
+  thrown in /home2/aaralacademy/public_html/fetch.php on line 4
+[12-Mar-2026 10:55:12 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "db" in /home2/aaralacademy/public_html/fetch.php:4
+Stack trace:
+#0 {main}
+  thrown in /home2/aaralacademy/public_html/fetch.php on line 4
+[12-Mar-2026 10:56:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home2/aaralacademy/public_html/update.php:2
+Stack trace:
+#0 /home2/aaralacademy/public_html/update.php(2): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'aaral')
+#1 {main}
+  thrown in /home2/aaralacademy/public_html/update.php on line 2
+[12-Mar-2026 17:02:58 UTC] PHP Warning:  require_once(/home2/aaralacademy/public_html/PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in /home2/aaralacademy/public_html/contact_process.php on line 8
+[12-Mar-2026 17:02:58 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/aaralacademy/public_html/PHPMailer/src/Exception.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/aaralacademy/public_html/contact_process.php:8
+Stack trace:
+#0 {main}
+  thrown in /home2/aaralacademy/public_html/contact_process.php on line 8
+[12-Mar-2026 17:11:07 UTC] PHP Warning:  require_once(/home2/aaralacademy/public_html/PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in /home2/aaralacademy/public_html/contact_process.php on line 8
+[12-Mar-2026 17:11:07 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/aaralacademy/public_html/PHPMailer/src/Exception.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home2/aaralacademy/public_html/contact_process.php:8
+Stack trace:
+#0 {main}
+  thrown in /home2/aaralacademy/public_html/contact_process.php on line 8
+[13-Mar-2026 08:50:43 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/aaralacademy/public_html/view_registration.php on line 3
+[18-Mar-2026 04:55:07 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/aaralacademy/public_html/view_registration.php on line 3
+[05-Jun-2026 14:13:09 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/aaralacademy/public_html/view_registration.php on line 3
+[03-Jul-2026 05:01:31 UTC] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_deleted, O_RDWR) failed: Permission denied (13) in /home2/aaralacademy/public_html/index.php on line 2
+[03-Jul-2026 05:01:31 UTC] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home2/aaralacademy/public_html/index.php on line 2
+[21-Jul-2026 20:35:58 UTC] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/ea-php83/sess_deleted, O_RDWR) failed: Permission denied (13) in /home2/aaralacademy/public_html/index.php on line 2
+[21-Jul-2026 20:35:58 UTC] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/ea-php83) in /home2/aaralacademy/public_html/index.php on line 2
